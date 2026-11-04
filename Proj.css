@@ -1,0 +1,47 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; margin: 0; padding: 1rem; display: grid;}
+header { background: #000; color: #fff; padding: 1rem;border: 2px solid #000;}
+nav{ border: 2px solid #000; padding: 1rem; }
+nav ul { display: flex; flex-wrap: wrap;gap: 1rem;list-style: none; padding: 0;}
+article {background: #161618;color: #fff; padding: 1rem;border: 2px solid #00ff2a;}
+aside {background: #161618;color: #fff; padding: 1rem;border: 2px solid #00ff2a;}
+#str5 {background: #ff8c00;color: #fff;}
+section{ border: 2px solid #000; padding: 1rem; }
+section h2{color: #ff0000}
+section ul { display: flex; flex-wrap: wrap;gap: 1rem; padding: 0;}
+section li {margin: 0.25rem;}
+table{background: #161618;color: #fff; padding: 1rem;border: 1px solid #00ff2a;}
+th, td {border: 1px solid rgb(255, 0, 0);padding: 6px;}
+form{background: #161618;color: #fff; padding: 1rem;border: 2px solid #00ff2a;}
+footer{background: #161618;color: #fff; padding: 1rem;border: 2px solid #00ff2a;}
+ @media (min-width: 48rem) {
+.strona {
+    display: grid;
+    grid-template-columns: 12rem 1fr 14rem;
+    grid-template-areas:
+        "str1 str1 str1"
+        "str2 str2 str2"
+        "str3 str3 str3"
+        "str4 str4 aside"
+        "str5 str5 str5"
+        "kafle kafle kafle"
+        "str6 str6 str7"
+        "str8 str8 str8";
+    gap: 1rem;
+}
+#str1 {grid-area: str1;}
+#str2 {grid-area: str2;}
+#str3 {grid-area: str3;}
+#str4 {grid-area: str4;}
+aside {grid-area: aside;}
+#str5 {grid-area: str5;}
+#str6 {grid-area: str6;}
+#str7 {grid-area: str7;}
+#str8 {grid-area: str8;}
+.kafle {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+}

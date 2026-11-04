@@ -1,0 +1,2 @@
+co sprawilo trudnosc:Dla mnie sprawilo trudnosci zeby strona wygladala taj jak ją zaplanowałem w rid-template-areas:
+co zrozumiałem:ze pudelka są fajna i prostą rzeczą dzieki których łatwo można ustawić jak twoja strona ma wyglądać ze padding jest tylko do "odzielania" innych pudelek a o ukladzie to ze uklad jest wazny i rzeczy nie powwiny sie nachodzic
