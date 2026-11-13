@@ -5,7 +5,7 @@ nav{ border: 2px solid #000; padding: 1rem; }
 nav ul { display: flex; flex-wrap: wrap;gap: 1rem;list-style: none; padding: 0;}
 article {background: #161618;color: #fff; padding: 1rem;border: 2px solid #00ff2a;}
 aside {background: #161618;color: #fff; padding: 1rem;border: 2px solid #00ff2a;}
-#str5 {background: #ff8c00;color: #fff;}
+#str5 {background: #854900;color: #fff;}
 section{ border: 2px solid #000; padding: 1rem; }
 section h2{color: #ff0000}
 section ul { display: flex; flex-wrap: wrap;gap: 1rem; padding: 0;}
