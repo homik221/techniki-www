@@ -1,6 +1,6 @@
+let dane = [12, 30, 7, 22, 15];
 function szkic(p) {
     let wysokosc = 300;
-    let dane = [12, 30, 7, 22, 15];
     let kontener;
     p.setup = function () {
         kontener = document.getElementById('wykres');
@@ -22,3 +22,19 @@ function szkic(p) {
     };
 }
 new p5(szkic, 'wykres');
+document.getElementById('str7').addEventListener('submit', function(event) {
+    event.preventDefault();
+
+    let pole = document.getElementById('liczba');
+    let liczba1 = pole.valueAsNumber;
+
+    if (!Number.isFinite(liczba1)) {
+        return;
+    }
+
+    dane.push(liczba1);
+    if(dane.length>5){
+        dane.shift();
+    }
+    pole.value = '';
+});
