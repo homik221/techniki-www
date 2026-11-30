@@ -8,16 +8,20 @@ aside {background: #161618;color: #fff; padding: 1rem;border: 2px solid #00ff2a;
 #str5 {background: #854900;color: #fff;}
 section{ border: 2px solid #000; padding: 1rem; }
 section h2{color: #ff0000}
+caption{color: #000000}
 section ul { display: flex; flex-wrap: wrap;gap: 1rem; padding: 0;}
 section li {margin: 0.25rem;}
 table{background: #161618;color: #fff; padding: 1rem;border: 1px solid #00ff2a;}
 th, td {border: 1px solid rgb(255, 0, 0);padding: 6px;}
 form{background: #161618;color: #fff; padding: 1rem;border: 2px solid #00ff2a;}
 footer{background: #161618;color: #fff; padding: 1rem;border: 2px solid #00ff2a;}
+#wykr {min-width: 0;}
+#wykres {width: 100%;min-width: 0;overflow: hidden;}
+#wykres canvas {max-width: 100%;display: block;}
  @media (min-width: 48rem) {
 .strona {
     display: grid;
-    grid-template-columns: 12rem 1fr 14rem;
+    grid-template-columns: minmax(0, 12rem) minmax(0, 1fr) minmax(0, 14rem);
     grid-template-areas:
         "str1 str1 str1"
         "str2 str2 str2"
@@ -26,6 +30,7 @@ footer{background: #161618;color: #fff; padding: 1rem;border: 2px solid #00ff2a;
         "str5 str5 str5"
         "kafle kafle kafle"
         "str6 str6 str7"
+        "wykr wykr wykr"
         "str8 str8 str8";
     gap: 1rem;
 }
@@ -37,6 +42,7 @@ aside {grid-area: aside;}
 #str5 {grid-area: str5;}
 #str6 {grid-area: str6;}
 #str7 {grid-area: str7;}
+#wykr {grid-area: wykr;}
 #str8 {grid-area: str8;}
 .kafle {
     grid-column: 1 / -1;
