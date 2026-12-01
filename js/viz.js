@@ -33,7 +33,7 @@ document.getElementById('str7').addEventListener('submit', function(event) {
     }
 
     dane.push(liczba1);
-    if(dane.length>5){
+    if(dane.length>7){
         dane.shift();
     }
     pole.value = '';
